@@ -17,9 +17,9 @@ const HeroSection = () => {
            </path>
          </svg>  
        <div className='flex items-center gap-4'> 
-        <select className='bg-black/20 text-white border border-gray-500 px-5 py-1 rounded'>
-         <option>English</option> 
-         <option>Hindi</option>
+        <select className='bg-black/20 text-white border border-gray-500 px-5 py-1 rounded focus:border-2 focus:border-white'>
+         <option className="bg-white text-black">English</option>
+         <option className="bg-white text-black">Hindi</option>
         </select>
         <button className='bg-red-600 text-white px-4 py-1 rounded font-semibold text-sm'> 
          Sign In

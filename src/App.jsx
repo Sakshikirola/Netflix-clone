@@ -3,6 +3,7 @@ import HeroSection from './Components/HeroSection'
 import Trending from './Components/Trending'
 import Reasons from './Components/Reasons'
 import Faq from './Components/Faq'
+import Footer from './Components/Footer'
 
 const App = () => {
   return (
@@ -10,7 +11,8 @@ const App = () => {
       <HeroSection/>  
       <Trending/>
       <Reasons/> 
-      <Faq/> 
+      <Faq/>
+      <Footer/> 
     </div>
   )
 }
