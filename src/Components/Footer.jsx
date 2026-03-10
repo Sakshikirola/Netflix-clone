@@ -3,19 +3,19 @@ import { FaChevronRight } from 'react-icons/fa'
 
 const Footer = () => {
   return (
-    <div className='px-30 py-10 mt-8 pb-30'>
-      <p className='text-white flex items-center justify-center'>Ready to watch? Enter your email to create or restart your membership.</p>
-      <div className='flex gap-3 items-center justify-center mt-3'>
+    <div className='px-6 md:px-12 lg:px-20 xl:px-30 py-10 mt-8 pb-30'>
+      <p className='text-white text-center text-sm sm:text-base md:text-lg'>Ready to watch? Enter your email to create or restart your membership.</p>
+      <div className='flex flex-col sm:flex-row gap-3 items-center justify-center mt-3'>
         <input type="email" placeholder='Email address'
-        className='bg-black/60 border border-gray-500 rounded w-140 px-4 py-4 placeholder-gray-400 font-semibold'
+        className='bg-black/60 border border-gray-500 rounded w-full sm:w-80 md:w-110 lg:w-140 px-4 py-4 placeholder-gray-400 font-semibold'
         />
-       <button className='px-8 py-3 text-white bg-red-600 rounded text-2xl font-semibold flex items-center gap-2'>
-         Get Started <FaChevronRight/> 
+       <button className='px-8 py-3 text-white bg-red-600 rounded text-sm sm:text-base md:text-lg font-semibold flex items-center gap-2'>
+         Get Started <FaChevronRight/>  
        </button>  
       </div>   
 
       <p className='text-[#FFFFFFB3] mt-20 text-lg'>Questions? Call <span className='underline'>000-800-919-1743</span></p>
-      <div className='mt-10 text-[#FFFFFFB3] underline flex gap-30'>
+      <div className='mt-10 text-[#FFFFFFB3] underline grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-8'>
        <ul className='flex flex-col gap-2'>
         <li>FAQ</li>
         <li>Investor Relations</li>
@@ -41,13 +41,13 @@ const Footer = () => {
        </ul> 
       </div>
 
-      <select className="bg-black/30 text-white border border-gray-500 px-5 py-1 rounded mt-15 focus:border-2 focus:border-white">
+      <select className="bg-black/30 text-white border border-gray-500 px-5 py-1 rounded mt-10 md:mt-15 focus:border-2 focus:border-white">
        <option className="bg-white text-black">English</option>
        <option className="bg-white text-black">Hindi</option> 
       </select>
 
-      <p className='text-[#FFFFFFB3] mt-10 text-sm'>Netflix India</p>
-      <p className='text-[#FFFFFFB3] mt-10 text-sm'>This page is protected by Google reCAPTCHA to ensure you're not a bot. <span className='text-blue-400 underline'>Learn more.</span></p>
+      <p className='text-[#FFFFFFB3] mt-10 text-xs sm:text-sm max-w-2xl'>Netflix India</p>
+      <p className='text-[#FFFFFFB3] mt-10 text-xs sm:text-sm max-w-2xl'>This page is protected by Google reCAPTCHA to ensure you're not a bot. <span className='text-blue-400 underline'>Learn more.</span></p>
 
     </div>
   )

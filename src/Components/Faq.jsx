@@ -40,24 +40,24 @@ const Faq = () => {
   }
 
   return (
-    <div className='bg-black pt-8 px-30'>
-      <h2 className='text-white text-2xl font-bold mb-6'>Frequently Asked Questions</h2>
+    <div className='bg-black pt-8 px-6 md:px-12 lg:px-20 xl:px-30'>
+      <h2 className='text-white text-lg sm:text-xl md:text-2xl font-bold mb-6'>Frequently Asked Questions</h2>
 
       {/* FAQ */}
       {faqData.map((faq,index) => (
         <div key={index} className='mb-4 bg-zinc-800'>
          <div className='flex justify-between items-center p-5 cursor-pointer text-white' 
           onClick={() => toggleFaq(index)}>
-           <h2 className="text-2xl">{faq.question}</h2> 
+           <h2 className="text-base sm:text-lg md:text-xl lg:text-2xl">{faq.question}</h2> 
            <span className="text-4xl">
               {open === index ? <MdClose/> : <MdAdd/>}  
             </span>
          </div>
 
           {open === index && (
-            <div className="p-5 border-t-2 border-black text-white">     
-              <h2 className="text-2xl">{faq.answer}</h2>
-              <h2 className="text-2xl mt-6">{faq.answer1}</h2> 
+            <div className="p-4 md:p-5 border-t-2 border-black text-white">     
+              <h2 className="text-sm sm:text-base md:text-lg lg:text-xl">{faq.answer}</h2>
+              <h2 className="text-sm sm:text-base md:text-lg lg:text-xl mt-6">{faq.answer1}</h2> 
             </div> 
           )}
         </div>

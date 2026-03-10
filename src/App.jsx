@@ -1,20 +1,17 @@
-import React from 'react'
-import HeroSection from './Components/HeroSection'
-import Trending from './Components/Trending'
-import Reasons from './Components/Reasons'
-import Faq from './Components/Faq'
-import Footer from './Components/Footer'
+import { Routes, Route } from 'react-router-dom'
+import Landing from './Components/Landing'
+import Sign from './SignIn/Sign'
+
 
 const App = () => {
   return (
     <div className='min-h-screen'> 
-      <HeroSection/>  
-      <Trending/>
-      <Reasons/> 
-      <Faq/>
-      <Footer/> 
+      <Routes>
+        <Route path='/' element={<Landing/>}/>
+        <Route path='/signin' element={<Sign/>}/>   
+      </Routes> 
     </div>
   )
 }
 
-export default App
+export default App 
