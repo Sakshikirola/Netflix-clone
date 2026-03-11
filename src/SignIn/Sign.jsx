@@ -1,7 +1,14 @@
 import React from 'react'
 import { FaChevronDown } from 'react-icons/fa'
+import { useNavigate } from 'react-router-dom'
 
 const Sign = () => {
+  
+  const navigate = useNavigate();
+  const handleContinue = () => {  
+    navigate("/home");
+  } 
+
   return (
     <div className='min-h-screen bg-linear-to-b from-[#3a0000] via-[#2b0101] to-black'>
       <div className='w-full border-b border-red-950 h-20 flex items-center px-6 md:px-12 lg:px-40'>
@@ -11,14 +18,16 @@ const Sign = () => {
          </svg> 
       </div>
 
-      <div className="flex justify-center mt-10 px-4"> 
+      <div className="flex justify-center mt-10 px-4">  
        <div className="w-full max-w-md md:max-w-xl lg:max-w-md px-4 sm:px-6">  
         <h2 className="text-white font-bold text-2xl sm:text-3xl">Enter your info to sign in</h2> 
         <p className="text-[#FFFFFFB3] text-lg mt-2">Or get started with a new account.</p> 
         <input type="email" placeholder="Email or mobile number"
          className="mt-6 bg-black/60 border border-gray-500 rounded w-full text-sm px-4 py-3 placeholder-gray-400 font-semibold"
         /> 
-        <button className='mt-3 w-full py-3 bg-red-600 text-white font-bold rounded text-sm sm:text-base'>Continue</button>
+        <button
+         onClick={handleContinue}
+        className='mt-3 w-full py-3 bg-red-600 text-white font-bold rounded text-sm sm:text-base'>Continue</button>
 
         <p className='text-white mt-10 sm:mt-12 flex items-center gap-2'>Get Help<FaChevronDown/></p> 
         <p className='mt-12 text-[#FFFFFFB3] text-xs'>This page is protected by Google reCAPTCHA to ensure you're not a bot.</p>
