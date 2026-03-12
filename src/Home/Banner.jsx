@@ -2,16 +2,16 @@ import React, { useEffect, useState } from 'react'
 import axios from "axios";
 
 const Banner = () => {
-  const [movie, setMovie] = useState({});
+  const [movie, setMovie] = useState({});  
 
   useEffect(() => {
-    async function fetchData(){
-        const response = await axios.get(
+    async function fetchData(){ 
+        const response = await axios.get( 
          "https://api.themoviedb.org/3/trending/movie/week?api_key=301c2f30a867425aa35bf7f462650fa6"
-        )
+        ) 
 
         const randomMovie = response.data.results[Math.floor(Math.random() * response.data.results.length)];
-        setMovie(randomMovie);
+        setMovie(randomMovie);  
     } 
     fetchData();
   }, [])
@@ -24,8 +24,8 @@ const Banner = () => {
 
       {/* content */} 
       <div className='relative z-10 flex flex-col justify-end h-full px-6 md:px-12 pb-20 max-w-xl'>
-        <h1 className='text-4xl md:text-5xl font-bold mb-4'>
-            {movie.title}
+        <h1 className='text-4xl md:text-5xl font-bold mb-4'>    
+            {movie.title} 
         </h1>
         <div className='flex gap-4 mb-4'>
           <button className="bg-white text-black px-6 py-2 rounded font-semibold hover:bg-gray-200 transition">

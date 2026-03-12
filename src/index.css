@@ -10,10 +10,11 @@ body{
   display: none; 
 }
 
-.hide-scrollbar::-webkit-scrollbar {
+.hide-scrollbar::-webkit-scrollbar { 
   display: none;
 }
 
 .text-stroke {
   -webkit-text-stroke: 3px white;
 }
+
