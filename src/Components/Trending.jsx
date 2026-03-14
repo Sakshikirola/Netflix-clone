@@ -24,7 +24,7 @@ const Trending = () => {
 
      <div className='relative mt-2 flex items-center'>  
       <div className='flex items-center py-6 md:py-10 lg:py-12 px-0.5 bg-[#ffffff1a] mr-2 rounded-lg'> 
-        <button onClick={scrollLeft} className="text-white text-xl"> 
+        <button onClick={scrollLeft} className="text-white text-xl">  
          <FaChevronLeft />
         </button> 
       </div> 
