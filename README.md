@@ -1,16 +1,65 @@
-# React + Vite
+# Netflix Clone (React + Tailwind)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive **Netflix Landing Page + Sign In + Home Page UI Clone** built using React and Tailwind CSS. 
+This project focuses on building a modern streaming platform interface while practicing component structure, responsive design, and UI interactions.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
 
-## React Compiler
+* Responsive Netflix-style "Landing Page"
+* Sign In Page UI
+* Navigation using "React Router"
+* "Home Page UI" with multiple movie sections
+* Reusable React components
+* Netflix-inspired "UI design"
+* Fully responsive layout (mobile, tablet, desktop)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🛠 Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* React
+* Tailwind CSS
+* React Router
+* JavaScript (ES6+)
+
+---
+
+## 📸 Screenshots
+
+### Landing Page
+![Landing Page](./screenshots/LandingPage.png) 
+
+### Sign In Page
+![Sign In](./screenshots/Sigin.png)
+
+### Home Page
+![Home](./screenshots/Homepage.png)
+---
+
+## 📌 Learning Outcomes
+
+Through this project I practiced:
+
+* Building reusable React components
+* Responsive UI design with Tailwind
+* Client-side routing
+* Structuring a real-world React project
+
+---
+
+## 📎 Live Demo
+
+(Add deployed project link here)
+
+---
+
+## 📎 GitHub Repository
+https://github.com/Sakshikirola/Netflix-clone 
+
+---
+
+## 👨‍💻 Author
+Sakshi Kirola
+Created as part of my **frontend development learning journey**. 

@@ -4,14 +4,14 @@ import axios from "axios";
 const Row = ({ title, fetchUrl }) => { 
 
   const [movies, setMovies] = useState([]); 
-  useEffect(() => {
+  useEffect(() => { 
     async function fetchData() {
       const response = await axios.get(fetchUrl); 
-      setMovies(response.data.results); 
+      setMovies(response.data.results);  
     }
 
     fetchData();
-  }, [fetchUrl]);
+  }, [fetchUrl]); 
 
   return (
     <div className='text-white px-6 md:px-12 mt-8'>

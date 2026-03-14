@@ -3,6 +3,7 @@ import Navbar from './Navbar'
 import Banner from './Banner'
 import Row from './Row'
 import requests from '../Api'
+import Footer from './Footer2'
 
 const Home = () => {
   return (
@@ -14,6 +15,7 @@ const Home = () => {
       <Row title="Action Movies" fetchUrl={requests.action} /> 
       <Row title="Comedy Movies" fetchUrl={requests.comedy} />
       <Row title="Horror Movies" fetchUrl={requests.horror} />
+      <Footer/>
     </div>
   )
 }
