@@ -51,7 +51,7 @@ Through this project I practiced:
 
 ## 📎 Live Demo
 
-(Add deployed project link here)
+https://netflix-clone-gold-six-80.vercel.app/
 
 ---
 
